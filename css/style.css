@@ -1,0 +1,133 @@
+/* SEXY SCANDAL 記事LP */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  background: #f3efe9;
+  color: #222;
+  line-height: 1.7;
+  -webkit-text-size-adjust: 100%;
+}
+.wrap { max-width: 680px; margin: 0 auto; background: #fff; box-shadow: 0 0 24px rgba(0,0,0,.12); }
+img.panel { display: block; width: 100%; height: auto; }
+
+/* キャンペーン帯 */
+.band {
+  background: linear-gradient(90deg, #8a0e0e, #c11212, #8a0e0e);
+  color: #fff; text-align: center; font-weight: bold;
+  padding: 10px 8px; font-size: 15px; letter-spacing: .05em;
+}
+.band .y { color: #ffe14d; }
+
+/* FV */
+.fv { text-align: center; padding: 22px 16px 8px; background: linear-gradient(180deg, #191925, #2a2a3d); color: #fff; }
+.fv .media { font-size: 12px; color: #ffd9ec; letter-spacing: .2em; }
+.fv h1 { font-size: 27px; line-height: 1.45; margin: 10px 0 6px; }
+.fv h1 .pink { color: #ff5da2; }
+.fv h1 .amber { color: #f5a623; }
+.fv .sub { font-size: 14px; color: #e8e8f0; }
+.fv img.fvimg { width: 100%; height: auto; display: block; margin-top: 14px; }
+.fv .fvcopy { padding: 14px 6px 18px; font-size: 16px; font-weight: bold; }
+.fv .fvcopy .marker { background: linear-gradient(transparent 62%, #e6007e 62%); padding: 0 2px; }
+
+/* CTAボタン */
+.cta { padding: 18px 16px 26px; text-align: center; background: #fff; }
+.cta a.btn {
+  display: block; max-width: 520px; margin: 0 auto;
+  background: linear-gradient(180deg, #ff7a1a, #e85d00);
+  color: #fff; font-size: 19px; font-weight: bold; text-decoration: none;
+  padding: 17px 10px; border-radius: 999px;
+  box-shadow: 0 5px 0 #a83e00, 0 10px 18px rgba(0,0,0,.2);
+}
+.cta a.btn:active { transform: translateY(3px); box-shadow: 0 2px 0 #a83e00; }
+.cta .micro { font-size: 11px; color: #888; margin-top: 10px; }
+.cta.dark { background: #191925; }
+.cta.dark .micro { color: #bbb; }
+
+/* セクション見出し */
+.sec { padding: 30px 16px 6px; }
+.sec h2 {
+  font-size: 21px; line-height: 1.5; text-align: center;
+  border-top: 3px solid #191925; border-bottom: 3px solid #191925;
+  padding: 12px 6px; margin-bottom: 14px;
+}
+.sec h2 .pink { color: #e6007e; }
+.sec h2 .red { color: #c11212; }
+.sec p { font-size: 15px; margin-bottom: 12px; }
+.sec p .marker { background: linear-gradient(transparent 62%, #fff06a 62%); font-weight: bold; padding: 0 2px; }
+.sec p .markerp { background: linear-gradient(transparent 62%, #ffb3d1 62%); font-weight: bold; padding: 0 2px; }
+.sec p .b { font-weight: bold; }
+
+/* 90%円グラフセクション */
+.survey {
+  margin: 26px 0 8px; padding: 26px 16px 20px;
+  background: repeating-linear-gradient(45deg, #fff5f8, #fff5f8 14px, #ffeef4 14px, #ffeef4 28px);
+  border-top: 4px solid #e6007e; border-bottom: 4px solid #e6007e;
+  text-align: center;
+}
+.survey .lead { font-size: 15px; font-weight: bold; color: #555; }
+.survey h2 { font-size: 23px; line-height: 1.5; margin: 8px 0 4px; }
+.survey h2 .big { font-size: 30px; color: #e6007e; }
+.survey .pie { width: 250px; height: 250px; margin: 14px auto 6px; position: relative; }
+.survey .pie .center {
+  position: absolute; inset: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+}
+.survey .pie .num { font-size: 56px; font-weight: bold; color: #e6007e; line-height: 1; }
+.survey .pie .num small { font-size: 26px; }
+.survey .pie .cap { font-size: 12px; color: #555; margin-top: 6px; font-weight: bold; }
+.survey .legend { font-size: 13px; color: #444; margin-top: 8px; }
+.survey .legend .sw { display: inline-block; width: 12px; height: 12px; margin: 0 4px 0 12px; vertical-align: -1px; }
+.survey .note { font-size: 10px; color: #999; margin-top: 12px; }
+.survey .concl { font-size: 16px; font-weight: bold; margin-top: 12px; }
+.survey .concl .marker { background: linear-gradient(transparent 62%, #fff06a 62%); padding: 0 2px; }
+
+/* テキストパート（旧20コマ） */
+.textpart { padding: 30px 16px 10px; background: #fdfbf7; }
+.textpart h2 { font-size: 21px; text-align: center; line-height: 1.5; margin-bottom: 16px; }
+.textpart h2 .blue { color: #0057b8; }
+.textpart .point {
+  background: #fff; border: 2px solid #191925; border-radius: 10px;
+  padding: 14px 14px 8px; margin-bottom: 14px;
+}
+.textpart .point .no {
+  display: inline-block; background: #191925; color: #fff; font-weight: bold;
+  font-size: 12px; padding: 2px 10px; border-radius: 999px; margin-bottom: 6px;
+}
+.textpart .point h3 { font-size: 16px; margin-bottom: 6px; }
+.textpart .point p { font-size: 14px; color: #444; }
+.textpart .concl { text-align: center; font-size: 17px; font-weight: bold; padding: 8px 0 14px; }
+.textpart .concl .pink { color: #e6007e; }
+
+/* 解説カード */
+.cards { padding: 6px 16px 10px; }
+.card { border: 2px solid #ddd; border-left: 8px solid #f5a623; border-radius: 8px; padding: 12px 14px; margin-bottom: 12px; background: #fff; }
+.card h3 { font-size: 16px; margin-bottom: 4px; }
+.card p { font-size: 14px; color: #444; }
+
+/* 商品・オファー */
+.offer { background: #191925; color: #fff; padding: 30px 16px 8px; text-align: center; }
+.offer h2 { font-size: 22px; margin-bottom: 6px; }
+.offer h2 .amber { color: #f5a623; }
+.offer img.prod { width: 62%; max-width: 340px; height: auto; border-radius: 10px; margin: 12px auto; display: block; }
+.offer .price-note { font-size: 13px; color: #ccc; }
+.offer .badges { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin: 14px 0 4px; }
+.offer .badge { background: #fff; color: #191925; font-weight: bold; font-size: 13px; padding: 7px 14px; border-radius: 999px; }
+
+/* 口コミ */
+.voice { margin: 0 16px 14px; border: 2px solid #ddd; border-radius: 10px; padding: 14px; background: #fffafc; }
+.voice .who { font-weight: bold; font-size: 14px; margin-bottom: 4px; }
+.voice .stars { color: #f5a623; font-size: 14px; }
+.voice p { font-size: 14px; color: #444; margin-top: 6px; }
+
+/* アンケート */
+.quiz { padding: 6px 16px 10px; }
+.quiz .q { border: 2px solid #191925; border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; }
+.quiz .q .qt { font-weight: bold; font-size: 15px; margin-bottom: 8px; }
+.quiz .q label { display: block; border: 1.5px solid #ccc; border-radius: 8px; padding: 9px 12px; margin-bottom: 7px; font-size: 14px; cursor: pointer; }
+.quiz .q input { margin-right: 8px; accent-color: #e6007e; }
+
+/* 注意書き・フッター */
+.notes { padding: 18px 16px 8px; font-size: 11px; color: #888; }
+footer { text-align: center; font-size: 11px; color: #aaa; padding: 14px 0 26px; }
+.manga-sep { height: 10px; background: #f3efe9; }
