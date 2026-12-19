@@ -141,3 +141,5 @@ footer { text-align: center; font-size: 11px; color: #aaa; padding: 14px 0 26px;
   .cta { padding: 16px 14px 24px; }
   .notes { font-size: 11.5px; line-height: 1.8; }
 }
+
+.inline-img { width: 100%; height: auto; display: block; border-radius: 10px; margin: 10px 0 14px; }
