@@ -143,3 +143,8 @@ footer { text-align: center; font-size: 11px; color: #aaa; padding: 14px 0 26px;
 }
 
 .inline-img { width: 100%; height: auto; display: block; border-radius: 10px; margin: 10px 0 14px; }
+
+.fv .stack { padding: 18px 10px 2px; }
+.fv .stack p { font-size: 19px; font-weight: bold; line-height: 1.7; margin-bottom: 8px; color: #fff; }
+.fv .stack p.big { font-size: 27px; }
+.fv .stack .pink { color: #ff5da2; }
