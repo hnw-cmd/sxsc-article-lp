@@ -64,7 +64,7 @@ img.panel, img.photo, video.photo { display: block; width: 100%; height: auto; }
 .voice-note { font-size: 12px; color: #999; margin-top: 12px; }
 
 /* オファー */
-.offer { background: #191925; padding: 10px 0 4px; }
+.offer { background: linear-gradient(165deg, #4a1e6e 0%, #8e2a7d 55%, #c2187a 100%); padding: 10px 0 4px; }
 .offer .lines p { color: #fff; }
 .offer .lines .yellow { color: #ffe14d; font-weight: bold; }
 .offer img.prod { width: 62%; max-width: 320px; height: auto; border-radius: 10px; margin: 8px auto 4px; display: block; }
