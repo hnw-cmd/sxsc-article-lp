@@ -3,7 +3,7 @@
 html { scroll-behavior: smooth; }
 body { font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif; background: #f3efe9; color: #222; -webkit-text-size-adjust: 100%; }
 .wrap { max-width: 600px; margin: 0 auto; background: #fff; box-shadow: 0 0 24px rgba(0,0,0,.12); }
-img.panel, img.photo { display: block; width: 100%; height: auto; }
+img.panel, img.photo, video.photo { display: block; width: 100%; height: auto; }
 
 .band { background: linear-gradient(90deg, #8a0e0e, #c11212, #8a0e0e); color: #fff; text-align: center; font-weight: bold; padding: 10px 8px; font-size: 15px; }
 .band .y { color: #ffe14d; }
@@ -48,11 +48,20 @@ img.panel, img.photo { display: block; width: 100%; height: auto; }
 .survey .legend .sw { display: inline-block; width: 12px; height: 12px; margin: 0 4px 0 12px; vertical-align: -1px; }
 .survey .note { font-size: 10px; color: #999; margin-top: 10px; }
 
-/* 口コミ */
-.voice { margin: 0 16px 14px; border: 2px solid #ddd; border-radius: 10px; padding: 14px; background: #fffafc; }
-.voice .who { font-weight: bold; font-size: 15px; }
-.voice .stars { color: #f5a623; }
-.voice p { font-size: 15.5px; line-height: 1.8; color: #444; margin-top: 6px; }
+/* 口コミ（レビューカード） */
+.voice-card { margin: 0 14px 24px; border: 2px solid #f0b9d2; border-radius: 16px; overflow: hidden; background: #fff; box-shadow: 0 8px 20px rgba(180,0,90,.13); }
+.voice-card img.voice-photo { display: block; width: 100%; height: auto; }
+.voice-body { padding: 18px 18px 16px; }
+.voice-head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.voice-badge { background: #e6007e; color: #fff; font-weight: bold; font-size: 15px; padding: 5px 14px; border-radius: 999px; letter-spacing: .06em; }
+.voice-meta { font-size: 15px; font-weight: bold; color: #666; }
+.voice-stars { color: #f5a623; font-size: 19px; letter-spacing: 2px; }
+.voice-title { font-size: 23px; font-weight: bold; line-height: 1.5; color: #b8006a; margin-bottom: 12px; }
+.voice-text { font-size: 19px; line-height: 1.9; color: #222; }
+.voice-text .hl { background: linear-gradient(transparent 60%, #fbff00 60%); font-weight: bold; padding: 0 2px; }
+.voice-text .pink { color: #e6007e; font-weight: bold; }
+.voice-text .big { font-size: 22px; font-weight: bold; color: #e60012; }
+.voice-note { font-size: 12px; color: #999; margin-top: 12px; }
 
 /* オファー */
 .offer { background: #191925; padding: 10px 0 4px; }
