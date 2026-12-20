@@ -31,7 +31,7 @@ img.panel, img.photo, video.photo { display: block; width: 100%; height: auto; }
 
 /* CTA */
 .cta { padding: 20px 16px 28px; text-align: center; }
-.cta a.btn { display: block; max-width: 520px; margin: 0 auto; min-height: 60px; background: linear-gradient(180deg, #ff7a1a, #e85d00); color: #fff; font-size: 20px; font-weight: bold; text-decoration: none; padding: 19px 10px; border-radius: 999px; box-shadow: 0 5px 0 #a83e00, 0 10px 18px rgba(0,0,0,.2); }
+.cta a.btn { display: block; max-width: 520px; margin: 0 auto; min-height: 60px; background: linear-gradient(180deg, #2fd35f, #12a94b); color: #fff; font-size: 20px; font-weight: bold; text-decoration: none; padding: 19px 10px; border-radius: 999px; box-shadow: 0 5px 0 #0b7a35, 0 10px 18px rgba(0,0,0,.2); }
 .cta .micro { font-size: 11px; color: #888; margin-top: 10px; }
 .cta.dark { background: #191925; }
 .cta.dark .micro { color: #bbb; }
